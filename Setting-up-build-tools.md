@@ -27,6 +27,19 @@ You can import the style guide into IntelliJ using a plugin like [this one](http
 You're code will not be merged if you do not follow the style guide as the build will not pass the the check phase of gradle.
 
 ## Common Problems
+### Failed to launch JVM
+#### Symptom
+GRIP crashes on startup and logs:
+```
+Exception in Application start method
+GRIP Error invoking method.
+GRIP Failed to launch JVM
+```
+
+#### Solution
+Build GRIP with a launcher compiled with `-pthread`.  Either follow @PeterJohnson's [instructions](https://github.com/WPIRoboticsProjects/GRIP/pull/637#issuecomment-236331158) or use the precompiled launcher. 
+
+
 ### UnsatisfiedLinkError
 
 The opencv library for linux requires gcc version 4.8 or higher in order for `GOMP_4.0` to be present. Check the version of gcc you have installed using gcc -v and update if necessary. 
