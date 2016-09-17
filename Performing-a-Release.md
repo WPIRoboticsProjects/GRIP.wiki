@@ -1,4 +1,4 @@
-1. Click "Draft a new release" here and set the version to `v[release number]`. You can save a draft of the release without publishing it.
+1. Click "Draft a new release" [here](https://github.com/WPIRoboticsProjects/GRIP/releases) and set the version to `v[release number]` (eg. `v1.5.1-RC2` or `v1.6.0`). You can save a draft of the release without publishing it.
 2. Checkout whatever commit you want to publish as a release.
 3. Run `git tag v[release number]`
 4. Run `git push upstream --tags` (assuming that you have this repository (ie. not your fork) set as 'upstream').
