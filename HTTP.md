@@ -6,7 +6,7 @@ GRIP is able to be controlled remotely through a simple HTTP API that allows rem
 - Supply image sources for a loaded pipeline
 - Retrieve published data
 
-The server defaults to use the TCP port 8080. This can be changed in the settings dialog.
+The server defaults to use the TCP port 8080. This can be changed in the settings dialog or with the `-p` or `--port` command line options
 
 ---
 ## How to use
