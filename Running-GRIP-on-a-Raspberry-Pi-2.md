@@ -1,6 +1,6 @@
 # **DISCLAIMER**
 
-This is community led and officially supported by the [@WPIRoboticsProjects/GRIP](https://github.com/orgs/WPIRoboticsProjects/teams/grip) core team  at the moment. <br>
+This is community led and not officially supported by the [@WPIRoboticsProjects/GRIP](https://github.com/orgs/WPIRoboticsProjects/teams/grip) core team  at the moment. <br>
 If you have issues please direct them into this issue [#366](https://github.com/WPIRoboticsProjects/GRIP/issues/366) or chat with us in the [Gitter Chat](https://gitter.im/WPIRoboticsProjects/GRIP). Mention [@EdWard680](https://github.com/EdWard680) to get his attention and he may be able to help you out.<br>
 Please chat with one of us **before** opening a new issue with running on a PI.
 At this time (13 Dec 2016), these instructions do not result in functional code.  Multiple issues are open on the topic.  According to @bradmiller running GRIP on the Pi or the RoboRio is not recommended.  Instead, teams are encouraged to generate a Pipeline class from GRIP and incorporate that into their robot code.
