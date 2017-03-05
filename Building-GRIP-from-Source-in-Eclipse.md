@@ -1,3 +1,5 @@
+**NOTE: As discussed in issue #827, Eclipse's Gradle integration has broken. The below instructions are now defunct. Please use a different method to build GRIP (e.g. `gradlew`, IntelliJ, etc.)**
+
 # DISCLAIMER
 This page was created by [rlee287](https://github.com/rlee287) as a community project. These instructions need to be verified.
 
